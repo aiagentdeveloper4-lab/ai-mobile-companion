@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Ayla AI Companion",
+    "slug": "ayla-ai-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.artechlab.ayla",
+      "adaptiveIcon": { "backgroundColor": "#120F1C" }
+    },
+    "ios": { "bundleIdentifier": "com.artechlab.ayla" }
+  }
+}
